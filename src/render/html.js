@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained HTML report. No scripts, no external resources, strict CSP, embedded fonts.
 // All user-derived text is escaped.
 import { esc } from './escape.js';
@@ -243,7 +244,7 @@ function srcRef(m, item) {
  * @param {Report} r
  * @returns {string}
  */
-export function renderHtml(r) {
+function raw_renderHtml(r) {
   const sym = r.currency;
   const t = r.totals;
   const sources = [r.file, r.notesFile].filter(Boolean).join(' + ');
@@ -352,3 +353,5 @@ ${r.commentary ? `<section><h2>LLM commentary</h2><p class="intro">Optional. Wri
 </main>`;
   return page(`${TOOL}: ${r.headline}`, body);
 }
+
+export function renderHtml(...args) { return enhanceHtml(raw_renderHtml(...args)); }
