@@ -1,0 +1,25 @@
+name: New rule or pattern
+description: Propose a new "What to change" rule, a decision or action phrase, or a role preset.
+labels: [rule]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Meeting rule, Day rule, Decision phrase, Action-item phrase, Role preset or rate]
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Rule
+      description: The deterministic condition (times, counts, headcount, a phrase). It must be computable without an LLM.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Should fire / should not fire
+      description: At least one example of each (a meeting or a notes line), so we can add tests and avoid false positives.
+    validations:
+      required: true

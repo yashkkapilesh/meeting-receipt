@@ -1,0 +1,22 @@
+
+  meeting-receipt  Wed 2 Dec 2026, 13:30 to 16:00
+
+  Q1 planning offsite prep cost $3,975 and decided nothing
+
+  Attendee                  Role              Rate  In     Out         Cost
+  Marcus Hale               VP              $230/h  13:30  16:00       $575
+  Grace Liu                 Executive       $320/h  13:30  16:00       $800
+  Elena Rossi               Director        $180/h  13:30  16:00       $450
+  Jonah Park                Eng manager     $140/h  13:30  16:00       $350
+  Tomas Ortega              Sr engineer     $130/h  13:30  16:00       $325
+  Maya Chen                 PM              $115/h  13:30  16:00       $288
+  Ben Carter                Data            $105/h  13:30  16:00       $263
+  Aiko Tanaka               Designer         $95/h  13:30  16:00       $238
+  Ruth Adeyemi              Researcher       $95/h  13:30  16:00       $238
+  Felix Braun               Marketing        $90/h  13:30  16:00       $225
+  Omar Haddad               Sales            $90/h  13:30  16:00       $225
+  Total                                                                $3,975
+
+  Attendee-hours  27.5
+  Outcome         No decision
+

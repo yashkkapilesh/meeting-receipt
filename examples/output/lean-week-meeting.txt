@@ -1,0 +1,17 @@
+
+  meeting-receipt  Fri 4 Dec 2026, 16:00 to 16:45
+
+  Friday demo: 1 decision for $375
+
+  Attendee                  Role              Rate  In     Out         Cost
+  Ana Silva                 Other           $100/h  16:00  16:45        $75
+  Kim Novak                 Other           $100/h  16:00  16:45        $75
+  Li Wei                    Other           $100/h  16:00  16:45        $75
+  Raj Mehta                 Other           $100/h  16:00  16:45        $75
+  Theo Grant                Other           $100/h  16:00  16:45        $75
+  Total                                                                  $375
+
+  Attendee-hours  3.8
+  Outcome         1 decision
+  Decision        - Let's go with the annual plan banner on Monday.
+

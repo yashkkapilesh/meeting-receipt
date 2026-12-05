@@ -1,0 +1,30 @@
+{
+  "me": "maya@ledgerly.example",
+  "currency": "$",
+  "domains": [
+    "ledgerly.example"
+  ],
+  "defaultRole": "other",
+  "people": {
+    "maya@ledgerly.example": "pm",
+    "tomas@ledgerly.example": "senior-engineer",
+    "priya@ledgerly.example": "engineer",
+    "sam@ledgerly.example": "engineer",
+    "lena@ledgerly.example": "engineer",
+    "ivan@ledgerly.example": "engineer",
+    "jonah@ledgerly.example": "em",
+    "aiko@ledgerly.example": "designer",
+    "zoe@ledgerly.example": "designer",
+    "ruth@ledgerly.example": "researcher",
+    "ben@ledgerly.example": "data",
+    "elena@ledgerly.example": "director",
+    "marcus@ledgerly.example": "vp",
+    "grace@ledgerly.example": "exec",
+    "omar@ledgerly.example": "sales",
+    "nina@ledgerly.example": "support",
+    "felix@ledgerly.example": "marketing"
+  },
+  "rates": {
+    "exec": 320
+  }
+}

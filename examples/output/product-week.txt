@@ -1,0 +1,58 @@
+
+  meeting-receipt  Maya Chen (Product), week 49, 30 Nov to 4 Dec 2026
+                   examples/product-week.ics + examples/notes.md
+
+  $15,688  75% of this week's meeting spend ended without a decision
+  20 meetings, 129.3 attendee-hours and an estimated $15,688 from 30 Nov to 4
+  Dec 2026. 7 decisions and 9 action items were written down; Wednesday was
+  the busiest day.
+
+  Day     In     8   10  12  14  16  18  Out    Mtgs  Att-hrs       Cost
+  Mon 30  09:30  ···▒▒▒····███·······  14:30     3     27.5     $3,123
+  Tue 1   09:30  ···▒··██······▒▒▒···  16:30     4     13.8     $1,561
+  Wed 2   09:30  ···▒···▒▒··▒▒▒▒▒·█··  17:00     4     37.0     $5,120
+  Thu 3   09:30  ···▒██·█········▒▒▒·  17:15     5     20.0     $2,350
+  Fri 4   09:30  ···▒··▒▒····▒▒··▒▒··  17:00     4     31.0     $3,534
+  Total                                         20    129.3    $15,688
+                  █ decision recorded   ▒ no decision or no notes
+
+  Decision yield  1 per 18 attendee-hours (0.054 per attendee-hour)
+  Per decision    $2,241
+  Busiest day     Wed 2 Dec, 37.0 attendee-hours in 4 meetings
+
+  Costliest meetings                       People      Cost  Outcome
+   1  Q1 planning offsite prep    Wed 13:30    11    $3,975  No decision
+   2  All hands                   Fri 16:00    17    $2,145  No notes
+   3  Sprint planning             Mon 13:00     9    $1,478  1 decision
+   4  Product weekly sync         Mon 10:00    12    $1,425  No decision
+   5  Pricing decision            Tue 11:00     7      $995  2 decisions
+      15 more in the HTML report (--format html -o report.html)
+
+  What to change
+  warning  Notes, but nothing decided or assigned (6)                   $8,055
+           Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975) has
+           notes but no decision or action item.
+           Fix: Spend the last three minutes on "what did we decide, who does
+           what, by when" and write it down.
+  warning  Large meeting, no decision (3)                               $6,340
+           Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975): 11
+           people and no decision.
+           Fix: Invite the people who own the decision; send everyone else a
+           written summary.
+  warning  Recurring series with no decisions this week                 $1,100
+           Daily standup met 5 times (10.0 attendee-hours, $1,100) and
+           recorded no decision.
+           Fix: Shorten it, make it fortnightly, or cancel it for a month and
+           see who misses it.
+  notice   Status update that could be written (2)                      $3,570
+           All hands (Fri 4 Dec, 16:00, 17 people, $2,145) looks like a status
+           update.
+           Fix: Move updates to a written thread; keep the meeting for
+           blockers and decisions only.
+  notice   Longer than an hour (2)                                      $5,453
+           Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975) runs
+           150 minutes.
+           Fix: Cap it at 50 minutes, or split the agenda and send pre-reads.
+           4 more rules fired; see the HTML or Markdown report.
+
+  Share it   --card week.svg   --format html -o report.html   --badge

@@ -1,0 +1,6 @@
+{
+  "name": "meeting-receipt",
+  "description": "The cost and outcome of every meeting. Drop in a calendar export (.ics) and notes: attendee-hours, estimated cost from editable role rates, decisions and action items, decision yield, busiest day, and a punch-clock time card per meeting. CLI and in-browser web app; your calendar never leaves your machine. No API key.",
+  "topics": ["product-management", "meetings", "calendar", "ics", "icalendar", "meeting-cost", "decisions", "action-items", "productivity", "cli", "local-first", "deterministic"],
+  "homepage": ""
+}

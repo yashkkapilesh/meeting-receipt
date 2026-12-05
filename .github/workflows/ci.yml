@@ -1,0 +1,31 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm run lint
+      - run: npm test
+      - name: Examples are up to date
+        run: |
+          node scripts/build-examples.js
+          git diff --exit-code -- examples web/examples.js
+      - name: Keyless demo
+        run: node bin/meeting-receipt.js demo --no-color
+      - name: Time card and gates
+        run: |
+          node bin/meeting-receipt.js examples/lean-week.ics --notes examples/lean-notes.md --card timecard.svg --badge-json badge.json -q
+          head -c 200 timecard.svg && cat badge.json
+          if node bin/meeting-receipt.js demo -q --max-cost 1000; then echo "gate should have failed" && exit 1; fi

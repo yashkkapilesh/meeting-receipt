@@ -1,0 +1,666 @@
+{
+  "tool": "meeting-receipt",
+  "version": "0.1.0",
+  "file": "examples/lean-week.ics",
+  "notesFile": "examples/lean-notes.md",
+  "calendar": {
+    "name": "Fernhill (founding team)",
+    "zone": "America/New_York",
+    "events": 6
+  },
+  "week": {
+    "key": "2026-W49",
+    "number": 49,
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "label": "30 Nov to 4 Dec 2026"
+  },
+  "currency": "$",
+  "rates": {
+    "engineer": 100,
+    "senior-engineer": 130,
+    "pm": 115,
+    "designer": 95,
+    "researcher": 95,
+    "data": 105,
+    "em": 140,
+    "director": 180,
+    "vp": 230,
+    "exec": 300,
+    "sales": 90,
+    "support": 60,
+    "marketing": 90,
+    "other": 100,
+    "external": 0
+  },
+  "headline": "Each decision this week cost $206 in meetings",
+  "summary": "6 meetings, 12.3 attendee-hours and an estimated $1,233 from 30 Nov to 4 Dec 2026. 6 decisions and 4 action items were written down; Friday was the busiest day.",
+  "totals": {
+    "meetings": 6,
+    "minutes": 205,
+    "calendarMinutes": 205,
+    "attendeeHours": 12.33,
+    "cost": 1233.33,
+    "decisions": 6,
+    "actions": 4,
+    "decisionYield": 0.487,
+    "costPerDecision": 205.55,
+    "outcomeCost": 1233.33,
+    "decidedCost": 1233.33,
+    "noOutcomeCost": 0,
+    "unknownCost": 0,
+    "outcomeRate": 1,
+    "noDecisionShare": 0,
+    "people": 5
+  },
+  "busiestDay": {
+    "date": "2026-12-04",
+    "dow": "Fri",
+    "label": "Fri 4 Dec",
+    "attendeeHours": 3.75,
+    "minutes": 45,
+    "meetings": 1
+  },
+  "days": [
+    {
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "label": "Mon 30 Nov",
+      "meetings": 1,
+      "minutes": 30,
+      "calendarMinutes": 30,
+      "attendeeHours": 2.5,
+      "cost": 250,
+      "decisions": 1,
+      "actions": 1,
+      "first": "09:30",
+      "last": "10:00",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 600,
+          "id": "2026-11-30-0930-monday-plan",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 480,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "label": "Tue 1 Dec",
+      "meetings": 1,
+      "minutes": 30,
+      "calendarMinutes": 30,
+      "attendeeHours": 1.5,
+      "cost": 150,
+      "decisions": 1,
+      "actions": 1,
+      "first": "14:00",
+      "last": "14:30",
+      "blocks": [
+        {
+          "startMin": 840,
+          "endMin": 870,
+          "id": "2026-12-01-1400-pricing-page-review",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 300,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "label": "Wed 2 Dec",
+      "meetings": 1,
+      "minutes": 50,
+      "calendarMinutes": 50,
+      "attendeeHours": 2.5,
+      "cost": 250,
+      "decisions": 1,
+      "actions": 1,
+      "first": "11:00",
+      "last": "11:50",
+      "blocks": [
+        {
+          "startMin": 660,
+          "endMin": 710,
+          "id": "2026-12-02-1100-onboarding-teardown",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 370,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "label": "Thu 3 Dec",
+      "meetings": 2,
+      "minutes": 50,
+      "calendarMinutes": 50,
+      "attendeeHours": 2.08,
+      "cost": 208.33,
+      "decisions": 2,
+      "actions": 1,
+      "first": "10:00",
+      "last": "15:25",
+      "blocks": [
+        {
+          "startMin": 600,
+          "endMin": 625,
+          "id": "2026-12-03-1000-investor-update-draft",
+          "outcome": "decided"
+        },
+        {
+          "startMin": 900,
+          "endMin": 925,
+          "id": "2026-12-03-1500-bug-triage",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 275,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "label": "Fri 4 Dec",
+      "meetings": 1,
+      "minutes": 45,
+      "calendarMinutes": 45,
+      "attendeeHours": 3.75,
+      "cost": 375,
+      "decisions": 1,
+      "actions": 0,
+      "first": "16:00",
+      "last": "16:45",
+      "blocks": [
+        {
+          "startMin": 960,
+          "endMin": 1005,
+          "id": "2026-12-04-1600-friday-demo",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 420,
+      "longestRun": 1
+    }
+  ],
+  "meetings": [
+    {
+      "id": "2026-11-30-0930-monday-plan",
+      "uid": "fh-01@fernhill.example",
+      "seriesKey": "fh-01@fernhill.example",
+      "title": "Monday plan",
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "dayLabel": "Mon 30 Nov",
+      "start": "09:30",
+      "end": "10:00",
+      "startMin": 570,
+      "endMin": 600,
+      "minutes": 30,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Ana Silva",
+          "email": "ana@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Kim Novak",
+          "email": "kim@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Li Wei",
+          "email": "li@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Raj Mehta",
+          "email": "raj@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Theo Grant",
+          "email": "theo@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 5,
+      "rooms": 0,
+      "attendeeHours": 2.5,
+      "cost": 250,
+      "decisions": [
+        {
+          "text": "This week's bets are onboarding, pricing page, investor update.",
+          "line": 4,
+          "pattern": "label"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@raj to fix the first-run crash by Wednesday",
+          "line": 5,
+          "pattern": "checkbox",
+          "owner": "raj",
+          "due": "Wednesday"
+        }
+      ],
+      "notesSource": "examples/lean-notes.md:3",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-01-1400-pricing-page-review",
+      "uid": "fh-02@fernhill.example",
+      "seriesKey": "fh-02@fernhill.example",
+      "title": "Pricing page review",
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "dayLabel": "Tue 1 Dec",
+      "start": "14:00",
+      "end": "14:30",
+      "startMin": 840,
+      "endMin": 870,
+      "minutes": 30,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Kim Novak",
+          "email": "kim@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Ana Silva",
+          "email": "ana@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Theo Grant",
+          "email": "theo@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 3,
+      "rooms": 0,
+      "attendeeHours": 1.5,
+      "cost": 150,
+      "decisions": [
+        {
+          "text": "Approved the new copy with one change to the FAQ.",
+          "line": 8,
+          "pattern": "approved"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@kim to publish the page by Thursday",
+          "line": 9,
+          "pattern": "checkbox",
+          "owner": "kim",
+          "due": "Thursday"
+        }
+      ],
+      "notesSource": "examples/lean-notes.md:7",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-02-1100-onboarding-teardown",
+      "uid": "fh-03@fernhill.example",
+      "seriesKey": "fh-03@fernhill.example",
+      "title": "Onboarding teardown",
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "dayLabel": "Wed 2 Dec",
+      "start": "11:00",
+      "end": "11:50",
+      "startMin": 660,
+      "endMin": 710,
+      "minutes": 50,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Li Wei",
+          "email": "li@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Ana Silva",
+          "email": "ana@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Raj Mehta",
+          "email": "raj@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 3,
+      "rooms": 0,
+      "attendeeHours": 2.5,
+      "cost": 250,
+      "decisions": [
+        {
+          "text": "We decided to cut the welcome tour to two steps.",
+          "line": 12,
+          "pattern": "we-decided"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@li to ship the two-step tour by Friday",
+          "line": 13,
+          "pattern": "checkbox",
+          "owner": "li",
+          "due": "Friday"
+        }
+      ],
+      "notesSource": "examples/lean-notes.md:11",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1000-investor-update-draft",
+      "uid": "fh-04@fernhill.example",
+      "seriesKey": "fh-04@fernhill.example",
+      "title": "Investor update draft",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "10:00",
+      "end": "10:25",
+      "startMin": 600,
+      "endMin": 625,
+      "minutes": 25,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Ana Silva",
+          "email": "ana@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Theo Grant",
+          "email": "theo@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 2,
+      "rooms": 0,
+      "attendeeHours": 0.83,
+      "cost": 83.33,
+      "decisions": [
+        {
+          "text": "Final call: send it Monday morning.",
+          "line": 16,
+          "pattern": "final-call"
+        }
+      ],
+      "actions": [],
+      "notesSource": "examples/lean-notes.md:15",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1500-bug-triage",
+      "uid": "fh-05@fernhill.example",
+      "seriesKey": "fh-05@fernhill.example",
+      "title": "Bug triage",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "15:00",
+      "end": "15:25",
+      "startMin": 900,
+      "endMin": 925,
+      "minutes": 25,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Raj Mehta",
+          "email": "raj@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Kim Novak",
+          "email": "kim@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Li Wei",
+          "email": "li@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 3,
+      "rooms": 0,
+      "attendeeHours": 1.25,
+      "cost": 125,
+      "decisions": [
+        {
+          "text": "Agreed to close 6 bugs as won't fix.",
+          "line": 19,
+          "pattern": "decided-to"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@raj to take the 3 crash bugs",
+          "line": 20,
+          "pattern": "checkbox",
+          "owner": "raj",
+          "due": null
+        }
+      ],
+      "notesSource": "examples/lean-notes.md:18",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-04-1600-friday-demo",
+      "uid": "fh-06@fernhill.example",
+      "seriesKey": "fh-06@fernhill.example",
+      "title": "Friday demo",
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "dayLabel": "Fri 4 Dec",
+      "start": "16:00",
+      "end": "16:45",
+      "startMin": 960,
+      "endMin": 1005,
+      "minutes": 45,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Ana Silva",
+          "email": "ana@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Kim Novak",
+          "email": "kim@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Li Wei",
+          "email": "li@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Raj Mehta",
+          "email": "raj@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Theo Grant",
+          "email": "theo@fernhill.example",
+          "role": "other",
+          "roleLabel": "Other",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 5,
+      "rooms": 0,
+      "attendeeHours": 3.75,
+      "cost": 375,
+      "decisions": [
+        {
+          "text": "Let's go with the annual plan banner on Monday.",
+          "line": 24,
+          "pattern": "go-with"
+        }
+      ],
+      "actions": [],
+      "notesSource": "examples/lean-notes.md:22",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    }
+  ],
+  "weeks": [
+    {
+      "key": "2026-W49",
+      "label": "30 Nov to 4 Dec 2026",
+      "start": "2026-11-30",
+      "meetings": 6,
+      "minutes": 205,
+      "attendeeHours": 12.33,
+      "cost": 1233.33,
+      "decisions": 6,
+      "actions": 4,
+      "selected": true
+    }
+  ],
+  "findings": [],
+  "skipped": {
+    "allDay": 0,
+    "cancelled": 0,
+    "free": 0,
+    "solo": 0,
+    "declined": 0
+  },
+  "redacted": false,
+  "badge": {
+    "label": "meeting yield",
+    "message": "6 decisions for $1.2k",
+    "color": "brightgreen",
+    "url": "https://img.shields.io/badge/meeting%20yield-6%20decisions%20for%20%241.2k-brightgreen",
+    "markdown": "[![meeting yield: 6 decisions for $1.2k](https://img.shields.io/badge/meeting%20yield-6%20decisions%20for%20%241.2k-brightgreen)](https://github.com/yashkkapilesh/meeting-receipt)"
+  },
+  "warnings": [],
+  "commentary": null
+}

@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//meeting-receipt//example//EN
+X-WR-CALNAME:Fernhill (founding team)
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:fh-01@fernhill.example
+DTSTART;TZID=America/New_York:20261130T093000
+DTEND;TZID=America/New_York:20261130T100000
+SUMMARY:Monday plan
+DESCRIPTION:Pick the three bets for the week.
+ORGANIZER;CN=Ana Silva:mailto:ana@fernhill.example
+ATTENDEE;CN=Raj Mehta;PARTSTAT=ACCEPTED:mailto:raj@fernhill.example
+ATTENDEE;CN=Li Wei;PARTSTAT=ACCEPTED:mailto:li@fernhill.example
+ATTENDEE;CN=Kim Novak;PARTSTAT=ACCEPTED:mailto:kim@fernhill.example
+ATTENDEE;CN=Theo Grant;PARTSTAT=ACCEPTED:mailto:theo@fernhill.example
+END:VEVENT
+BEGIN:VEVENT
+UID:fh-02@fernhill.example
+DTSTART;TZID=America/New_York:20261201T140000
+DTEND;TZID=America/New_York:20261201T143000
+SUMMARY:Pricing page review
+DESCRIPTION:Approve the new pricing page copy.
+ORGANIZER;CN=Kim Novak:mailto:kim@fernhill.example
+ATTENDEE;CN=Ana Silva;PARTSTAT=ACCEPTED:mailto:ana@fernhill.example
+ATTENDEE;CN=Theo Grant;PARTSTAT=ACCEPTED:mailto:theo@fernhill.example
+END:VEVENT
+BEGIN:VEVENT
+UID:fh-03@fernhill.example
+DTSTART;TZID=America/New_York:20261202T110000
+DTEND;TZID=America/New_York:20261202T115000
+SUMMARY:Onboarding teardown
+DESCRIPTION:Walk through the first-run flow and pick fixes.
+ORGANIZER;CN=Li Wei:mailto:li@fernhill.example
+ATTENDEE;CN=Ana Silva;PARTSTAT=ACCEPTED:mailto:ana@fernhill.example
+ATTENDEE;CN=Raj Mehta;PARTSTAT=ACCEPTED:mailto:raj@fernhill.example
+END:VEVENT
+BEGIN:VEVENT
+UID:fh-04@fernhill.example
+DTSTART;TZID=America/New_York:20261203T100000
+DTEND;TZID=America/New_York:20261203T102500
+SUMMARY:Investor update draft
+DESCRIPTION:Finalise the November update.
+ORGANIZER;CN=Ana Silva:mailto:ana@fernhill.example
+ATTENDEE;CN=Theo Grant;PARTSTAT=ACCEPTED:mailto:theo@fernhill.example
+END:VEVENT
+BEGIN:VEVENT
+UID:fh-05@fernhill.example
+DTSTART;TZID=America/New_York:20261203T150000
+DTEND;TZID=America/New_York:20261203T152500
+SUMMARY:Bug triage
+DESCRIPTION:Sort the 14 open bugs.
+ORGANIZER;CN=Raj Mehta:mailto:raj@fernhill.example
+ATTENDEE;CN=Li Wei;PARTSTAT=ACCEPTED:mailto:li@fernhill.example
+ATTENDEE;CN=Kim Novak;PARTSTAT=ACCEPTED:mailto:kim@fernhill.example
+END:VEVENT
+BEGIN:VEVENT
+UID:fh-06@fernhill.example
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T164500
+SUMMARY:Friday demo
+DESCRIPTION:Demo what shipped. Decide what ships Monday.
+ORGANIZER;CN=Ana Silva:mailto:ana@fernhill.example
+ATTENDEE;CN=Raj Mehta;PARTSTAT=ACCEPTED:mailto:raj@fernhill.example
+ATTENDEE;CN=Li Wei;PARTSTAT=ACCEPTED:mailto:li@fernhill.example
+ATTENDEE;CN=Kim Novak;PARTSTAT=ACCEPTED:mailto:kim@fernhill.example
+ATTENDEE;CN=Theo Grant;PARTSTAT=ACCEPTED:mailto:theo@fernhill.example
+END:VEVENT
+END:VCALENDAR

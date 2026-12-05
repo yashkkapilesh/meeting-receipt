@@ -1,0 +1,61 @@
+{
+  "name": "meeting-receipt",
+  "version": "0.1.0",
+  "description": "The cost and outcome of every meeting. Reads a calendar export (.ics) and optional notes: attendee-hours, estimated cost from editable role rates, decisions and action items, decision yield, weekly totals and a punch-clock time card per meeting. Local, deterministic, no API key.",
+  "type": "module",
+  "bin": {
+    "meeting-receipt": "bin/meeting-receipt.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./render": "./src/render/index.js",
+    "./card": "./src/render/card.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "web/",
+    "skill/",
+    "examples/*.ics",
+    "examples/*.md",
+    "examples/team.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "demo": "node bin/meeting-receipt.js demo",
+    "examples": "node scripts/build-examples.js",
+    "web": "node bin/meeting-receipt.js web"
+  },
+  "keywords": [
+    "meetings",
+    "calendar",
+    "ics",
+    "icalendar",
+    "meeting-cost",
+    "product-management",
+    "decisions",
+    "action-items",
+    "productivity",
+    "cli",
+    "deterministic",
+    "local-first"
+  ],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/meeting-receipt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/meeting-receipt/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/meeting-receipt#readme"
+}

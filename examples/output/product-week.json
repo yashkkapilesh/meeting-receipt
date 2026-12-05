@@ -1,0 +1,2745 @@
+{
+  "tool": "meeting-receipt",
+  "version": "0.1.0",
+  "file": "examples/product-week.ics",
+  "notesFile": "examples/notes.md",
+  "calendar": {
+    "name": "Maya Chen (Product)",
+    "zone": "Europe/London",
+    "events": 25
+  },
+  "week": {
+    "key": "2026-W49",
+    "number": 49,
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "label": "30 Nov to 4 Dec 2026"
+  },
+  "currency": "$",
+  "rates": {
+    "engineer": 100,
+    "senior-engineer": 130,
+    "pm": 115,
+    "designer": 95,
+    "researcher": 95,
+    "data": 105,
+    "em": 140,
+    "director": 180,
+    "vp": 230,
+    "exec": 320,
+    "sales": 90,
+    "support": 60,
+    "marketing": 90,
+    "other": 100,
+    "external": 0
+  },
+  "headline": "75% of this week's meeting spend ended without a decision",
+  "summary": "20 meetings, 129.3 attendee-hours and an estimated $15,688 from 30 Nov to 4 Dec 2026. 7 decisions and 9 action items were written down; Wednesday was the busiest day.",
+  "totals": {
+    "meetings": 20,
+    "minutes": 945,
+    "calendarMinutes": 915,
+    "attendeeHours": 129.25,
+    "cost": 15687.5,
+    "decisions": 7,
+    "actions": 9,
+    "decisionYield": 0.054,
+    "costPerDecision": 2241.07,
+    "outcomeCost": 4128.75,
+    "decidedCost": 3930,
+    "noOutcomeCost": 8055,
+    "unknownCost": 3503.75,
+    "outcomeRate": 0.263,
+    "noDecisionShare": 0.749,
+    "people": 20
+  },
+  "busiestDay": {
+    "date": "2026-12-02",
+    "dow": "Wed",
+    "label": "Wed 2 Dec",
+    "attendeeHours": 37,
+    "minutes": 255,
+    "meetings": 4
+  },
+  "days": [
+    {
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "label": "Mon 30 Nov",
+      "meetings": 3,
+      "minutes": 165,
+      "calendarMinutes": 165,
+      "attendeeHours": 27.5,
+      "cost": 3122.5,
+      "decisions": 1,
+      "actions": 2,
+      "first": "09:30",
+      "last": "14:30",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 585,
+          "id": "2026-11-30-0930-daily-standup",
+          "outcome": "unknown"
+        },
+        {
+          "startMin": 600,
+          "endMin": 660,
+          "id": "2026-11-30-1000-product-weekly-sync",
+          "outcome": "none"
+        },
+        {
+          "startMin": 780,
+          "endMin": 870,
+          "id": "2026-11-30-1300-sprint-planning",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 210,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "label": "Tue 1 Dec",
+      "meetings": 4,
+      "minutes": 150,
+      "calendarMinutes": 150,
+      "attendeeHours": 13.75,
+      "cost": 1561.25,
+      "decisions": 2,
+      "actions": 3,
+      "first": "09:30",
+      "last": "16:30",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 585,
+          "id": "2026-12-01-0930-daily-standup",
+          "outcome": "unknown"
+        },
+        {
+          "startMin": 660,
+          "endMin": 720,
+          "id": "2026-12-01-1100-pricing-decision",
+          "outcome": "decided"
+        },
+        {
+          "startMin": 900,
+          "endMin": 945,
+          "id": "2026-12-01-1500-customer-call-brightpath",
+          "outcome": "actions"
+        },
+        {
+          "startMin": 960,
+          "endMin": 990,
+          "id": "2026-12-01-1600-maya-elena-1-1",
+          "outcome": "unknown"
+        }
+      ],
+      "longestFocus": 180,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "label": "Wed 2 Dec",
+      "meetings": 4,
+      "minutes": 255,
+      "calendarMinutes": 255,
+      "attendeeHours": 37,
+      "cost": 5120,
+      "decisions": 1,
+      "actions": 1,
+      "first": "09:30",
+      "last": "17:00",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 585,
+          "id": "2026-12-02-0930-daily-standup",
+          "outcome": "none"
+        },
+        {
+          "startMin": 690,
+          "endMin": 750,
+          "id": "2026-12-02-1130-design-crit",
+          "outcome": "none"
+        },
+        {
+          "startMin": 810,
+          "endMin": 960,
+          "id": "2026-12-02-1330-q1-planning-offsite-prep",
+          "outcome": "none"
+        },
+        {
+          "startMin": 990,
+          "endMin": 1020,
+          "id": "2026-12-02-1630-hiring-debrief-senior-pm",
+          "outcome": "decided"
+        }
+      ],
+      "longestFocus": 105,
+      "longestRun": 1
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "label": "Thu 3 Dec",
+      "meetings": 5,
+      "minutes": 195,
+      "calendarMinutes": 165,
+      "attendeeHours": 20,
+      "cost": 2350,
+      "decisions": 3,
+      "actions": 3,
+      "first": "09:30",
+      "last": "17:15",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 585,
+          "id": "2026-12-03-0930-daily-standup",
+          "outcome": "unknown"
+        },
+        {
+          "startMin": 600,
+          "endMin": 660,
+          "id": "2026-12-03-1000-analytics-deep-dive",
+          "outcome": "decided"
+        },
+        {
+          "startMin": 690,
+          "endMin": 720,
+          "id": "2026-12-03-1130-launch-go-no-go-bulk-export",
+          "outcome": "decided"
+        },
+        {
+          "startMin": 975,
+          "endMin": 1035,
+          "id": "2026-12-03-1615-roadmap-review",
+          "outcome": "none"
+        },
+        {
+          "startMin": 990,
+          "endMin": 1020,
+          "id": "2026-12-03-1630-coffee-with-omar",
+          "outcome": "unknown"
+        }
+      ],
+      "longestFocus": 255,
+      "longestRun": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "label": "Fri 4 Dec",
+      "meetings": 4,
+      "minutes": 180,
+      "calendarMinutes": 180,
+      "attendeeHours": 31,
+      "cost": 3533.75,
+      "decisions": 0,
+      "actions": 0,
+      "first": "09:30",
+      "last": "17:00",
+      "blocks": [
+        {
+          "startMin": 570,
+          "endMin": 585,
+          "id": "2026-12-04-0930-daily-standup",
+          "outcome": "unknown"
+        },
+        {
+          "startMin": 660,
+          "endMin": 705,
+          "id": "2026-12-04-1100-vendor-demo-survey-tool",
+          "outcome": "unknown"
+        },
+        {
+          "startMin": 840,
+          "endMin": 900,
+          "id": "2026-12-04-1400-sprint-review",
+          "outcome": "none"
+        },
+        {
+          "startMin": 960,
+          "endMin": 1020,
+          "id": "2026-12-04-1600-all-hands",
+          "outcome": "unknown"
+        }
+      ],
+      "longestFocus": 135,
+      "longestRun": 1
+    }
+  ],
+  "meetings": [
+    {
+      "id": "2026-11-30-0930-daily-standup",
+      "uid": "standup@ledgerly.example",
+      "seriesKey": "standup@ledgerly.example",
+      "title": "Daily standup",
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "dayLabel": "Mon 30 Nov",
+      "start": "09:30",
+      "end": "09:45",
+      "startMin": 570,
+      "endMin": 585,
+      "minutes": 15,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 2,
+      "cost": 220,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-11-30-1000-product-weekly-sync",
+      "uid": "weekly-sync@ledgerly.example",
+      "seriesKey": "weekly-sync@ledgerly.example",
+      "title": "Product weekly sync",
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "dayLabel": "Mon 30 Nov",
+      "start": "10:00",
+      "end": "11:00",
+      "startMin": 600,
+      "endMin": 660,
+      "minutes": 60,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Marcus Hale",
+          "email": "marcus@ledgerly.example",
+          "role": "vp",
+          "roleLabel": "VP",
+          "rate": 230,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Zoe Martin",
+          "email": "zoe@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 12,
+      "rooms": 1,
+      "attendeeHours": 12,
+      "cost": 1425,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:11",
+      "hasAgenda": true,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-11-30-1300-sprint-planning",
+      "uid": "mr-010@ledgerly.example",
+      "seriesKey": "mr-010@ledgerly.example",
+      "title": "Sprint planning",
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "dayLabel": "Mon 30 Nov",
+      "start": "13:00",
+      "end": "14:30",
+      "startMin": 780,
+      "endMin": 870,
+      "minutes": 90,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 9,
+      "rooms": 0,
+      "attendeeHours": 13.5,
+      "cost": 1477.5,
+      "decisions": [
+        {
+          "text": "The CSV importer rewrite moves to sprint 26.",
+          "line": 6,
+          "pattern": "label"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@tomas to split the export job into chunks of 10k rows by Wednesday",
+          "line": 7,
+          "pattern": "checkbox",
+          "owner": "tomas",
+          "due": "Wednesday"
+        },
+        {
+          "text": "@aiko to finish the empty states for the export screen",
+          "line": 8,
+          "pattern": "checkbox",
+          "owner": "aiko",
+          "due": null
+        }
+      ],
+      "notesSource": "examples/notes.md:3",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-01-0930-daily-standup",
+      "uid": "standup@ledgerly.example",
+      "seriesKey": "standup@ledgerly.example",
+      "title": "Daily standup",
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "dayLabel": "Tue 1 Dec",
+      "start": "09:30",
+      "end": "09:45",
+      "startMin": 570,
+      "endMin": 585,
+      "minutes": 15,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 2,
+      "cost": 220,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-01-1100-pricing-decision",
+      "uid": "mr-011@ledgerly.example",
+      "seriesKey": "mr-011@ledgerly.example",
+      "title": "Pricing decision",
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "dayLabel": "Tue 1 Dec",
+      "start": "11:00",
+      "end": "12:00",
+      "startMin": 660,
+      "endMin": 720,
+      "minutes": 60,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Grace Liu",
+          "email": "grace@ledgerly.example",
+          "role": "exec",
+          "roleLabel": "Executive",
+          "rate": 320,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 7,
+      "rooms": 1,
+      "attendeeHours": 7,
+      "cost": 995,
+      "decisions": [
+        {
+          "text": "Annual plans get a 15% discount, not 20%.",
+          "line": 24,
+          "pattern": "section"
+        },
+        {
+          "text": "Starter tier stays at $12 per seat.",
+          "line": 25,
+          "pattern": "section"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@omar to update the pricing page copy by Friday",
+          "line": 28,
+          "pattern": "checkbox",
+          "owner": "omar",
+          "due": "Friday"
+        },
+        {
+          "text": "@ben to add plan mix to the revenue dashboard",
+          "line": 29,
+          "pattern": "checkbox",
+          "owner": "ben",
+          "due": null
+        }
+      ],
+      "notesSource": "examples/notes.md:19",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-01-1500-customer-call-brightpath",
+      "uid": "mr-012@ledgerly.example",
+      "seriesKey": "mr-012@ledgerly.example",
+      "title": "Customer call: Brightpath",
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "dayLabel": "Tue 1 Dec",
+      "start": "15:00",
+      "end": "15:45",
+      "startMin": 900,
+      "endMin": 945,
+      "minutes": 45,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Dana Reyes",
+          "email": "dana@brightpath.example",
+          "role": "external",
+          "roleLabel": "External guest",
+          "rate": 0,
+          "external": true,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Kofi Mensah",
+          "email": "kofi@brightpath.example",
+          "role": "external",
+          "roleLabel": "External guest",
+          "rate": 0,
+          "external": true,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 5,
+      "rooms": 0,
+      "attendeeHours": 3.75,
+      "cost": 198.75,
+      "decisions": [],
+      "actions": [
+        {
+          "text": "Omar will send the export beta invite by Wednesday",
+          "line": 34,
+          "pattern": "label",
+          "owner": "Omar",
+          "due": "Wednesday"
+        }
+      ],
+      "notesSource": "examples/notes.md:31",
+      "hasAgenda": true,
+      "outcome": "actions",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-01-1600-maya-elena-1-1",
+      "uid": "one-one-elena@ledgerly.example",
+      "seriesKey": "one-one-elena@ledgerly.example",
+      "title": "Maya / Elena 1:1",
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "dayLabel": "Tue 1 Dec",
+      "start": "16:00",
+      "end": "16:30",
+      "startMin": 960,
+      "endMin": 990,
+      "minutes": 30,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 2,
+      "rooms": 0,
+      "attendeeHours": 1,
+      "cost": 147.5,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-02-0930-daily-standup",
+      "uid": "standup@ledgerly.example",
+      "seriesKey": "standup@ledgerly.example",
+      "title": "Daily standup",
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "dayLabel": "Wed 2 Dec",
+      "start": "09:30",
+      "end": "09:45",
+      "startMin": 570,
+      "endMin": 585,
+      "minutes": 15,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 2,
+      "cost": 220,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:77",
+      "hasAgenda": false,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-02-1130-design-crit",
+      "uid": "design-crit@ledgerly.example",
+      "seriesKey": "design-crit@ledgerly.example",
+      "title": "Design crit",
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "dayLabel": "Wed 2 Dec",
+      "start": "11:30",
+      "end": "12:30",
+      "startMin": 690,
+      "endMin": 750,
+      "minutes": 60,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Zoe Martin",
+          "email": "zoe@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 5,
+      "rooms": 0,
+      "attendeeHours": 5,
+      "cost": 500,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:36",
+      "hasAgenda": true,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-02-1330-q1-planning-offsite-prep",
+      "uid": "mr-013@ledgerly.example",
+      "seriesKey": "mr-013@ledgerly.example",
+      "title": "Q1 planning offsite prep",
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "dayLabel": "Wed 2 Dec",
+      "start": "13:30",
+      "end": "16:00",
+      "startMin": 810,
+      "endMin": 960,
+      "minutes": 150,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Marcus Hale",
+          "email": "marcus@ledgerly.example",
+          "role": "vp",
+          "roleLabel": "VP",
+          "rate": 230,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Grace Liu",
+          "email": "grace@ledgerly.example",
+          "role": "exec",
+          "roleLabel": "Executive",
+          "rate": 320,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 11,
+      "rooms": 1,
+      "attendeeHours": 27.5,
+      "cost": 3975,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:42",
+      "hasAgenda": false,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-02-1630-hiring-debrief-senior-pm",
+      "uid": "mr-014@ledgerly.example",
+      "seriesKey": "mr-014@ledgerly.example",
+      "title": "Hiring debrief: senior PM",
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "dayLabel": "Wed 2 Dec",
+      "start": "16:30",
+      "end": "17:00",
+      "startMin": 990,
+      "endMin": 1020,
+      "minutes": 30,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Grace Liu",
+          "email": "grace@ledgerly.example",
+          "role": "exec",
+          "roleLabel": "Executive",
+          "rate": 320,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 5,
+      "rooms": 0,
+      "attendeeHours": 2.5,
+      "cost": 425,
+      "decisions": [
+        {
+          "text": "Agreed to make an offer to the final-round candidate.",
+          "line": 51,
+          "pattern": "decided-to"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@elena to send the offer by Friday",
+          "line": 52,
+          "pattern": "checkbox",
+          "owner": "elena",
+          "due": "Friday"
+        }
+      ],
+      "notesSource": "examples/notes.md:49",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-0930-daily-standup",
+      "uid": "standup@ledgerly.example",
+      "seriesKey": "standup@ledgerly.example",
+      "title": "Daily standup",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "09:30",
+      "end": "09:45",
+      "startMin": 570,
+      "endMin": 585,
+      "minutes": 15,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 2,
+      "cost": 220,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1000-analytics-deep-dive",
+      "uid": "mr-015@ledgerly.example",
+      "seriesKey": "mr-015@ledgerly.example",
+      "title": "Analytics deep dive",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "10:00",
+      "end": "11:00",
+      "startMin": 600,
+      "endMin": 660,
+      "minutes": 60,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 6,
+      "rooms": 0,
+      "attendeeHours": 6,
+      "cost": 555,
+      "decisions": [
+        {
+          "text": "We decided to ship the autofill fix before the redesign.",
+          "line": 57,
+          "pattern": "we-decided"
+        }
+      ],
+      "actions": [
+        {
+          "text": "Fix the Safari autofill bug",
+          "line": 58,
+          "pattern": "checkbox",
+          "owner": null,
+          "due": null
+        }
+      ],
+      "notesSource": "examples/notes.md:54",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1130-launch-go-no-go-bulk-export",
+      "uid": "mr-016@ledgerly.example",
+      "seriesKey": "mr-016@ledgerly.example",
+      "title": "Launch go / no-go: bulk export",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "11:30",
+      "end": "12:00",
+      "startMin": 690,
+      "endMin": 720,
+      "minutes": 30,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Marcus Hale",
+          "email": "marcus@ledgerly.example",
+          "role": "vp",
+          "roleLabel": "VP",
+          "rate": 230,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 4,
+      "cost": 477.5,
+      "decisions": [
+        {
+          "text": "Final call: go for GA on 8 Dec.",
+          "line": 62,
+          "pattern": "final-call"
+        },
+        {
+          "text": "Rollback plan reviewed and approved.",
+          "line": 63,
+          "pattern": "approved"
+        }
+      ],
+      "actions": [
+        {
+          "text": "@lena to turn on the flag for 10% of accounts on Monday",
+          "line": 64,
+          "pattern": "checkbox",
+          "owner": "lena",
+          "due": null
+        },
+        {
+          "text": "@felix to publish the launch post on Tuesday",
+          "line": 65,
+          "pattern": "checkbox",
+          "owner": "felix",
+          "due": null
+        }
+      ],
+      "notesSource": "examples/notes.md:60",
+      "hasAgenda": true,
+      "outcome": "decided",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1615-roadmap-review",
+      "uid": "roadmap-review@ledgerly.example",
+      "seriesKey": "roadmap-review@ledgerly.example",
+      "title": "Roadmap review",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "16:15",
+      "end": "17:15",
+      "startMin": 975,
+      "endMin": 1035,
+      "minutes": 60,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Marcus Hale",
+          "email": "marcus@ledgerly.example",
+          "role": "vp",
+          "roleLabel": "VP",
+          "rate": 230,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 7,
+      "rooms": 0,
+      "attendeeHours": 7,
+      "cost": 995,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:67",
+      "hasAgenda": true,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-03-1630-coffee-with-omar",
+      "uid": "mr-019@ledgerly.example",
+      "seriesKey": "mr-019@ledgerly.example",
+      "title": "Coffee with Omar",
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "dayLabel": "Thu 3 Dec",
+      "start": "16:30",
+      "end": "17:00",
+      "startMin": 990,
+      "endMin": 1020,
+      "minutes": 30,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 2,
+      "rooms": 0,
+      "attendeeHours": 1,
+      "cost": 102.5,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-04-0930-daily-standup",
+      "uid": "standup@ledgerly.example",
+      "seriesKey": "standup@ledgerly.example",
+      "title": "Daily standup",
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "dayLabel": "Fri 4 Dec",
+      "start": "09:30",
+      "end": "09:45",
+      "startMin": 570,
+      "endMin": 585,
+      "minutes": 15,
+      "recurring": true,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 8,
+      "rooms": 0,
+      "attendeeHours": 2,
+      "cost": 220,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": false,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-04-1100-vendor-demo-survey-tool",
+      "uid": "mr-020@ledgerly.example",
+      "seriesKey": "mr-020@ledgerly.example",
+      "title": "Vendor demo: survey tool",
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "dayLabel": "Fri 4 Dec",
+      "start": "11:00",
+      "end": "11:45",
+      "startMin": 660,
+      "endMin": 705,
+      "minutes": 45,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Zoe Martin",
+          "email": "zoe@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lars Berg",
+          "email": "lars@surveyly.example",
+          "role": "external",
+          "roleLabel": "External guest",
+          "rate": 0,
+          "external": true,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 4,
+      "rooms": 0,
+      "attendeeHours": 3,
+      "cost": 228.75,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": true,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-04-1400-sprint-review",
+      "uid": "mr-018@ledgerly.example",
+      "seriesKey": "mr-018@ledgerly.example",
+      "title": "Sprint review",
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "dayLabel": "Fri 4 Dec",
+      "start": "14:00",
+      "end": "15:00",
+      "startMin": 840,
+      "endMin": 900,
+      "minutes": 60,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 9,
+      "rooms": 0,
+      "attendeeHours": 9,
+      "cost": 940,
+      "decisions": [],
+      "actions": [],
+      "notesSource": "examples/notes.md:72",
+      "hasAgenda": false,
+      "outcome": "none",
+      "week": "2026-W49"
+    },
+    {
+      "id": "2026-12-04-1600-all-hands",
+      "uid": "mr-017@ledgerly.example",
+      "seriesKey": "mr-017@ledgerly.example",
+      "title": "All hands",
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "dayLabel": "Fri 4 Dec",
+      "start": "16:00",
+      "end": "17:00",
+      "startMin": 960,
+      "endMin": 1020,
+      "minutes": 60,
+      "recurring": false,
+      "attendees": [
+        {
+          "name": "Grace Liu",
+          "email": "grace@ledgerly.example",
+          "role": "exec",
+          "roleLabel": "Executive",
+          "rate": 320,
+          "external": false,
+          "optional": false,
+          "organizer": true
+        },
+        {
+          "name": "Marcus Hale",
+          "email": "marcus@ledgerly.example",
+          "role": "vp",
+          "roleLabel": "VP",
+          "rate": 230,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Elena Rossi",
+          "email": "elena@ledgerly.example",
+          "role": "director",
+          "roleLabel": "Director",
+          "rate": 180,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Jonah Park",
+          "email": "jonah@ledgerly.example",
+          "role": "em",
+          "roleLabel": "Engineering manager",
+          "rate": 140,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Tomas Ortega",
+          "email": "tomas@ledgerly.example",
+          "role": "senior-engineer",
+          "roleLabel": "Senior engineer",
+          "rate": 130,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Maya Chen",
+          "email": "maya@ledgerly.example",
+          "role": "pm",
+          "roleLabel": "Product manager",
+          "rate": 115,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ben Carter",
+          "email": "ben@ledgerly.example",
+          "role": "data",
+          "roleLabel": "Data / analytics",
+          "rate": 105,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ivan Petrov",
+          "email": "ivan@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Lena Fischer",
+          "email": "lena@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Priya Nair",
+          "email": "priya@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Sam Okafor",
+          "email": "sam@ledgerly.example",
+          "role": "engineer",
+          "roleLabel": "Engineer",
+          "rate": 100,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Aiko Tanaka",
+          "email": "aiko@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Ruth Adeyemi",
+          "email": "ruth@ledgerly.example",
+          "role": "researcher",
+          "roleLabel": "Researcher",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Zoe Martin",
+          "email": "zoe@ledgerly.example",
+          "role": "designer",
+          "roleLabel": "Designer",
+          "rate": 95,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Felix Braun",
+          "email": "felix@ledgerly.example",
+          "role": "marketing",
+          "roleLabel": "Marketing",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Omar Haddad",
+          "email": "omar@ledgerly.example",
+          "role": "sales",
+          "roleLabel": "Sales",
+          "rate": 90,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        },
+        {
+          "name": "Nina Kowalski",
+          "email": "nina@ledgerly.example",
+          "role": "support",
+          "roleLabel": "Support",
+          "rate": 60,
+          "external": false,
+          "optional": false,
+          "organizer": false
+        }
+      ],
+      "headcount": 17,
+      "rooms": 0,
+      "attendeeHours": 17,
+      "cost": 2145,
+      "decisions": [],
+      "actions": [],
+      "notesSource": null,
+      "hasAgenda": true,
+      "outcome": "unknown",
+      "week": "2026-W49"
+    }
+  ],
+  "weeks": [
+    {
+      "key": "2026-W47",
+      "label": "16 Nov to 20 Nov 2026",
+      "start": "2026-11-16",
+      "meetings": 10,
+      "minutes": 375,
+      "attendeeHours": 47,
+      "cost": 5487.5,
+      "decisions": 0,
+      "actions": 1,
+      "selected": false
+    },
+    {
+      "key": "2026-W48",
+      "label": "23 Nov to 27 Nov 2026",
+      "start": "2026-11-23",
+      "meetings": 11,
+      "minutes": 375,
+      "attendeeHours": 44.5,
+      "cost": 5540,
+      "decisions": 1,
+      "actions": 4,
+      "selected": false
+    },
+    {
+      "key": "2026-W49",
+      "label": "30 Nov to 4 Dec 2026",
+      "start": "2026-11-30",
+      "meetings": 20,
+      "minutes": 945,
+      "attendeeHours": 129.25,
+      "cost": 15687.5,
+      "decisions": 7,
+      "actions": 9,
+      "selected": true
+    }
+  ],
+  "findings": [
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-12-02-1330-q1-planning-offsite-prep"
+      ],
+      "date": null,
+      "cost": 3975,
+      "line": null
+    },
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Product weekly sync (Mon 30 Nov, 10:00, 12 people, $1,425) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-11-30-1000-product-weekly-sync"
+      ],
+      "date": null,
+      "cost": 1425,
+      "line": null
+    },
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Roadmap review (Thu 3 Dec, 16:15, 7 people, $995) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-12-03-1615-roadmap-review"
+      ],
+      "date": null,
+      "cost": 995,
+      "line": null
+    },
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Sprint review (Fri 4 Dec, 14:00, 9 people, $940) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-12-04-1400-sprint-review"
+      ],
+      "date": null,
+      "cost": 940,
+      "line": null
+    },
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Design crit (Wed 2 Dec, 11:30, 5 people, $500) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-12-02-1130-design-crit"
+      ],
+      "date": null,
+      "cost": 500,
+      "line": null
+    },
+    {
+      "ruleId": "no-outcome",
+      "severity": "warning",
+      "title": "Notes, but nothing decided or assigned",
+      "message": "Daily standup (Wed 2 Dec, 09:30, 8 people, $220) has notes but no decision or action item.",
+      "fix": "Spend the last three minutes on \"what did we decide, who does what, by when\" and write it down.",
+      "meetingIds": [
+        "2026-12-02-0930-daily-standup"
+      ],
+      "date": null,
+      "cost": 220,
+      "line": null
+    },
+    {
+      "ruleId": "large-no-decision",
+      "severity": "warning",
+      "title": "Large meeting, no decision",
+      "message": "Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975): 11 people and no decision.",
+      "fix": "Invite the people who own the decision; send everyone else a written summary.",
+      "meetingIds": [
+        "2026-12-02-1330-q1-planning-offsite-prep"
+      ],
+      "date": null,
+      "cost": 3975,
+      "line": null
+    },
+    {
+      "ruleId": "large-no-decision",
+      "severity": "warning",
+      "title": "Large meeting, no decision",
+      "message": "Product weekly sync (Mon 30 Nov, 10:00, 12 people, $1,425): 12 people and no decision.",
+      "fix": "Invite the people who own the decision; send everyone else a written summary.",
+      "meetingIds": [
+        "2026-11-30-1000-product-weekly-sync"
+      ],
+      "date": null,
+      "cost": 1425,
+      "line": null
+    },
+    {
+      "ruleId": "large-no-decision",
+      "severity": "warning",
+      "title": "Large meeting, no decision",
+      "message": "Sprint review (Fri 4 Dec, 14:00, 9 people, $940): 9 people and no decision.",
+      "fix": "Invite the people who own the decision; send everyone else a written summary.",
+      "meetingIds": [
+        "2026-12-04-1400-sprint-review"
+      ],
+      "date": null,
+      "cost": 940,
+      "line": null
+    },
+    {
+      "ruleId": "recurring-no-decision",
+      "severity": "warning",
+      "title": "Recurring series with no decisions this week",
+      "message": "Daily standup met 5 times (10.0 attendee-hours, $1,100) and recorded no decision.",
+      "fix": "Shorten it, make it fortnightly, or cancel it for a month and see who misses it.",
+      "meetingIds": [
+        "2026-11-30-0930-daily-standup",
+        "2026-12-01-0930-daily-standup",
+        "2026-12-02-0930-daily-standup",
+        "2026-12-03-0930-daily-standup",
+        "2026-12-04-0930-daily-standup"
+      ],
+      "date": null,
+      "cost": 1100,
+      "line": null
+    },
+    {
+      "ruleId": "status-meeting",
+      "severity": "notice",
+      "title": "Status update that could be written",
+      "message": "All hands (Fri 4 Dec, 16:00, 17 people, $2,145) looks like a status update.",
+      "fix": "Move updates to a written thread; keep the meeting for blockers and decisions only.",
+      "meetingIds": [
+        "2026-12-04-1600-all-hands"
+      ],
+      "date": null,
+      "cost": 2145,
+      "line": null
+    },
+    {
+      "ruleId": "status-meeting",
+      "severity": "notice",
+      "title": "Status update that could be written",
+      "message": "Product weekly sync (Mon 30 Nov, 10:00, 12 people, $1,425) looks like a status update.",
+      "fix": "Move updates to a written thread; keep the meeting for blockers and decisions only.",
+      "meetingIds": [
+        "2026-11-30-1000-product-weekly-sync"
+      ],
+      "date": null,
+      "cost": 1425,
+      "line": null
+    },
+    {
+      "ruleId": "long-meeting",
+      "severity": "notice",
+      "title": "Longer than an hour",
+      "message": "Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975) runs 150 minutes.",
+      "fix": "Cap it at 50 minutes, or split the agenda and send pre-reads.",
+      "meetingIds": [
+        "2026-12-02-1330-q1-planning-offsite-prep"
+      ],
+      "date": null,
+      "cost": 3975,
+      "line": null
+    },
+    {
+      "ruleId": "long-meeting",
+      "severity": "notice",
+      "title": "Longer than an hour",
+      "message": "Sprint planning (Mon 30 Nov, 13:00, 9 people, $1,478) runs 90 minutes.",
+      "fix": "Cap it at 50 minutes, or split the agenda and send pre-reads.",
+      "meetingIds": [
+        "2026-11-30-1300-sprint-planning"
+      ],
+      "date": null,
+      "cost": 1477.5,
+      "line": null
+    },
+    {
+      "ruleId": "no-agenda",
+      "severity": "notice",
+      "title": "No agenda in the invite",
+      "message": "Q1 planning offsite prep (Wed 2 Dec, 13:30, 11 people, $3,975) has no agenda.",
+      "fix": "Add three lines to the invite: the goal, the decision you need, and what to read first.",
+      "meetingIds": [
+        "2026-12-02-1330-q1-planning-offsite-prep"
+      ],
+      "date": null,
+      "cost": 3975,
+      "line": null
+    },
+    {
+      "ruleId": "no-agenda",
+      "severity": "notice",
+      "title": "No agenda in the invite",
+      "message": "Daily standup (5 times this week, 8 people, $1,100) has no agenda.",
+      "fix": "Add three lines to the invite: the goal, the decision you need, and what to read first.",
+      "meetingIds": [
+        "2026-11-30-0930-daily-standup",
+        "2026-12-01-0930-daily-standup",
+        "2026-12-02-0930-daily-standup",
+        "2026-12-03-0930-daily-standup",
+        "2026-12-04-0930-daily-standup"
+      ],
+      "date": null,
+      "cost": 1100,
+      "line": null
+    },
+    {
+      "ruleId": "no-agenda",
+      "severity": "notice",
+      "title": "No agenda in the invite",
+      "message": "Sprint review (Fri 4 Dec, 14:00, 9 people, $940) has no agenda.",
+      "fix": "Add three lines to the invite: the goal, the decision you need, and what to read first.",
+      "meetingIds": [
+        "2026-12-04-1400-sprint-review"
+      ],
+      "date": null,
+      "cost": 940,
+      "line": null
+    },
+    {
+      "ruleId": "no-notes",
+      "severity": "notice",
+      "title": "No notes, so the outcome is unknown",
+      "message": "6 meetings with three or more people ($3,254) left no notes: Daily standup (4 times), Vendor demo: survey tool, All hands.",
+      "fix": "Link one running notes doc in the invite and add a \"Decisions\" and \"Actions\" heading.",
+      "meetingIds": [
+        "2026-11-30-0930-daily-standup",
+        "2026-12-01-0930-daily-standup",
+        "2026-12-03-0930-daily-standup",
+        "2026-12-04-0930-daily-standup",
+        "2026-12-04-1100-vendor-demo-survey-tool",
+        "2026-12-04-1600-all-hands"
+      ],
+      "date": null,
+      "cost": 3253.75,
+      "line": null
+    },
+    {
+      "ruleId": "unowned-action",
+      "severity": "notice",
+      "title": "Action items without an owner",
+      "message": "Analytics deep dive (Thu 3 Dec): 1 action without an owner, e.g. \"Fix the Safari autofill bug\".",
+      "fix": "Give every action an owner and a date, or it belongs to nobody.",
+      "meetingIds": [
+        "2026-12-03-1000-analytics-deep-dive"
+      ],
+      "date": null,
+      "cost": 0,
+      "line": 58
+    },
+    {
+      "ruleId": "fragmented-day",
+      "severity": "notice",
+      "title": "No two-hour block for focus",
+      "message": "Wed 2 Dec: the longest free block is 105 minutes.",
+      "fix": "Protect one two-hour block a day and batch meetings around it.",
+      "meetingIds": [],
+      "date": "2026-12-02",
+      "cost": 0,
+      "line": null
+    }
+  ],
+  "skipped": {
+    "allDay": 1,
+    "cancelled": 1,
+    "free": 0,
+    "solo": 1,
+    "declined": 1
+  },
+  "redacted": false,
+  "badge": {
+    "label": "meeting yield",
+    "message": "7 decisions for $16k",
+    "color": "red",
+    "url": "https://img.shields.io/badge/meeting%20yield-7%20decisions%20for%20%2416k-red",
+    "markdown": "[![meeting yield: 7 decisions for $16k](https://img.shields.io/badge/meeting%20yield-7%20decisions%20for%20%2416k-red)](https://github.com/yashkkapilesh/meeting-receipt)"
+  },
+  "warnings": [],
+  "commentary": null
+}
