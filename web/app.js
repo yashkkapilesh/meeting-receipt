@@ -302,10 +302,17 @@ drop.addEventListener('dragover', (e) => {
   drop.classList.add('over');
 });
 drop.addEventListener('dragleave', () => drop.classList.remove('over'));
-drop.addEventListener('drop', (e) => {
+drop.addEventListener('drop', async (e) => {
   e.preventDefault();
   drop.classList.remove('over');
-  for (const f of [...(e.dataTransfer?.files ?? [])].slice(0, 2)) readFile(f);
+  // Apply the calendar before its notes, independently of drag order or file read speed.
+  const files = [...(e.dataTransfer?.files ?? [])].slice(0, 2);
+  files.sort((a, b) => Number(/\.ics$/i.test(b.name)) - Number(/\.ics$/i.test(a.name)));
+  try {
+    for (const file of files) await readFile(file);
+  } catch (error) {
+    showError(`Could not read the dropped files: ${error.message}`);
+  }
 });
 let timer = 0;
 notesArea.addEventListener('input', () => {

@@ -1,0 +1,18 @@
+{
+  "id": "meeting-receipt",
+  "title": "Meeting Receipt",
+  "category": "stakeholder-communication",
+  "summary": "Put meeting cost beside meeting outcomes.",
+  "useCase": "Read an ICS calendar export and optional notes to estimate attendee-hours and cost, identify written decisions/actions and compare weekly meeting patterns.",
+  "output": "Weekly and per-meeting time cards, decision yield, editable role rates, HTML/CSV/JSON and PNG/SVG downloads.",
+  "platform": "Node CLI + browser app",
+  "type": "tool",
+  "rank": -62,
+  "helpers": [],
+  "image": "assets/tools/meeting-receipt-900.webp",
+  "imageAlt": "Conceptual editorial cover for Meeting Receipt.",
+  "repository": "https://github.com/yashkkapilesh/meeting-receipt",
+  "download": "downloads/tools/meeting-receipt-source.zip",
+  "page": "resources/meeting-receipt.html",
+  "launch": "tools/github/meeting-receipt/web/"
+}

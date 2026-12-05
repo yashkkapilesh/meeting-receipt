@@ -142,3 +142,13 @@ table.m td:nth-child(3),table.m td:nth-child(4){display:none}
 .mob{display:inline}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.btn:active{transform:none}}
+
+/* Keyboard, touch and long-content polish. Native tool colors and visualizations are retained. */
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+button:disabled{cursor:not-allowed;opacity:.5}
+button,input,select,textarea{font:inherit}
+input:not([type=checkbox]):not([type=radio]):not([type=file]),select{min-height:44px}
+textarea{line-height:1.5}
+@media(max-width:680px){pre{max-width:100%;overflow-x:auto}input,select,textarea{max-width:100%}button{min-height:44px}h1{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{button,input[type=file],.toast{display:none!important}thead{display:table-header-group}}
